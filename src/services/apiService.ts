@@ -2,10 +2,21 @@
  * Backend API Client for SANDOW Sports Intelligence Platform
  * Connects the React Native Web & Mobile app directly to the FastAPI REST backend (http://localhost:8000).
  */
+import { Platform } from 'react-native';
 import { AssessmentResult, DrillAssessment } from '../types';
 import localAssessments from '../data/assessments.json';
 
-const API_BASE_URL = 'http://127.0.0.1:8000/api';
+const getApiBaseUrl = (): string => {
+  if (process.env.EXPO_PUBLIC_API_URL) {
+    return process.env.EXPO_PUBLIC_API_URL;
+  }
+  if (Platform.OS === 'android') {
+    return 'http://10.0.2.2:8000/api';
+  }
+  return 'http://127.0.0.1:8000/api';
+};
+
+const API_BASE_URL = getApiBaseUrl();
 
 class ApiService {
   private isOnline = false;

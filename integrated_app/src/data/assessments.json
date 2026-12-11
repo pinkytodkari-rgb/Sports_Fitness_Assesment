@@ -1,0 +1,52 @@
+[
+  {
+    "id": "drill-1",
+    "title": "Push-ups",
+    "category": "Upper Body Strength",
+    "duration": "60 secs",
+    "difficulty": "Intermediate",
+    "description": "Recognised via TCN and assessed via Pushup TFLite + Rule Engine for elbow flexion, body alignment, and rep counting.",
+    "targetMetric": "Full Posture + Rep Count",
+    "iconName": "body-outline",
+    "bannerColor": ["#FF5500", "#B83800"],
+    "exerciseType": "pushup",
+    "primaryAngleName": "ELBOW",
+    "secondaryAngleName": "BODY LINE"
+  },
+  {
+    "id": "drill-2",
+    "title": "Jumping Jacks",
+    "category": "Full Body Conditioning",
+    "duration": "60 secs",
+    "difficulty": "Beginner",
+    "description": "Recognised automatically via TCN exercise recognition.",
+    "targetMetric": "Exercise Recognition",
+    "iconName": "flash-outline",
+    "bannerColor": ["#00F2FE", "#4FACFE"],
+    "exerciseType": "jumpingjack"
+  },
+  {
+    "id": "drill-3",
+    "title": "Sit-ups",
+    "category": "Core Endurance",
+    "duration": "60 secs",
+    "difficulty": "Intermediate",
+    "description": "Recognised automatically via TCN exercise recognition.",
+    "targetMetric": "Exercise Recognition",
+    "iconName": "fitness-outline",
+    "bannerColor": ["#10B981", "#059669"],
+    "exerciseType": "situp"
+  },
+  {
+    "id": "drill-4",
+    "title": "Squats",
+    "category": "Lower Body Strength",
+    "duration": "60 secs",
+    "difficulty": "Intermediate",
+    "description": "Recognised automatically via TCN exercise recognition.",
+    "targetMetric": "Exercise Recognition",
+    "iconName": "barbell-outline",
+    "bannerColor": ["#7F00FF", "#E100FF"],
+    "exerciseType": "squat"
+  }
+]

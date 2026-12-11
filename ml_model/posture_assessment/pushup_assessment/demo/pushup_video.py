@@ -1,4 +1,5 @@
 import os
+import sys
 import cv2
 import mediapipe as mp
 
@@ -11,6 +12,9 @@ BASE_DIR = os.path.dirname(
         os.path.abspath(__file__)
     )
 )
+ML_MODEL_DIR = os.path.dirname(os.path.dirname(BASE_DIR))
+if ML_MODEL_DIR not in sys.path:
+    sys.path.insert(0, ML_MODEL_DIR)
 
 # --------------------------------------------------
 # Imports
@@ -64,7 +68,7 @@ VIDEO_PATH = os.path.join(
     "6.mp4"
 )
 
-cap = cv2.VideoCapture(VIDEO_PATH)
+cap = cv2.VideoCapture("C://Users//Nirja//Downloads//4742661-uhd_3840_2160_25fps.mp4")
 
 if not cap.isOpened():
 

@@ -32,3 +32,5 @@ android/
 
 # iOS
 ios/
+# Large model weights (>100MB)
+*.pt
